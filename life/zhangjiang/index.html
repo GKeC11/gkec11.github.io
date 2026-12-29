@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>张江日月光周边生活与租房筛选台账</title>
+  <style>
+    :root {
+      --bg: #f4f6fa; --card: #ffffff; --border: #e2e8f0; --text: #0f172a; --muted: #64748b;
+      --teal: #0f766e; --teal-soft: #ccfbf1; --blue: #2563eb; --blue-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120; --card: #111827; --border: #334155; --text: #f1f5f9; --muted: #94a3b8;
+        --teal: #2dd4bf; --teal-soft: #134e4a; --blue: #60a5fa; --blue-soft: #1e3a8a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 32px 18px; background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    .wrap { max-width: 900px; margin: 0 auto; }
+    .nav-back { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    .nav-back a { color: var(--muted); text-decoration: none; }
+    .nav-back a:hover { color: var(--teal); }
+    h1 { margin: 0 0 8px 0; font-size: 22px; font-weight: 700; }
+    .sub { margin: 0 0 24px 0; color: var(--muted); font-size: 13.5px; line-height: 1.6; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    a.card {
+      display: block; text-decoration: none; color: inherit; background: var(--card);
+      border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+      transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+    }
+    a.card:hover { transform: translateY(-2px); border-color: var(--teal); box-shadow: 0 6px 20px rgba(0,0,0,0.06); }
+    .tag { display: inline-block; padding: 3px 9px; border-radius: 6px; font-size: 12px; font-weight: 600; margin-bottom: 10px; }
+    .tag-spa { background: var(--teal-soft); color: var(--teal); }
+    .tag-rent { background: var(--blue-soft); color: var(--blue); }
+    .title { font-size: 17px; font-weight: 650; margin: 0 0 8px 0; }
+    .desc { color: var(--muted); font-size: 13px; line-height: 1.6; margin: 0 0 14px 0; }
+    .go { font-size: 13px; font-weight: 600; color: var(--teal); }
+    a.card.rent:hover { border-color: var(--blue); }
+    a.card.rent .go { color: var(--blue); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav-back" aria-label="面包屑导航">
+      <a href="/">个人主页</a>
+      <span>/</span>
+      <a href="../">Life</a>
+      <span>/</span>
+      <span>张江筛选台账</span>
+    </nav>
+    <h1>张江日月光（祖冲之路 2399 号总部）周边筛选台账</h1>
+    <p class="sub">中心点：日月光集团(上海)总部（浦东新区祖冲之路 2399 号） · 更新日期：2026-12-29（零密钥免外链交互地图 + 镇/行政村/居委社区 Voronoi 片区双向过滤 + 蜂窝全量覆盖） · 纯静态零依赖页面，支持手机与电脑直接筛选及复制导出 TSV。</p>
+    <div class="grid">
+      <a class="card" href="./spa/">
+        <span class="tag tag-spa">周边 20 km · 4,882 家 POI · 102街镇 / 1,571村居片区</span>
+        <div class="title">周边 20 公里 SPA · 足道 · 汤泉 · 推拿交互地图与全量表</div>
+        <p class="desc">采用零密钥高清瓦片 + Retina Canvas 叠加 102 个镇/街道、248 个行政村与 1,323 个居委社区片区联动筛选，覆盖 4,222 家有效主清单（精油/泰式SPA、足道采耳头疗、汤泉洗浴、经络推拿）。</p>
+        <div class="go">打开 SPA / 足道交互地图页 →</div>
+      </a>
+      <a class="card rent" href="./rentals/">
+        <span class="tag tag-rent">周边 10 km · 2,092 条记录 · 21街镇 / 245村居片区</span>
+        <div class="title">周边 10 公里租房候选交互地图与全量筛选表</div>
+        <p class="desc">采用零密钥高清瓦片叠加 21 个镇/街道、89 个行政村与 156 个居委社区片区联动筛选，按基础月租 &lt; 2,000 元/月分级，完整纳入村宅/弄堂直租公寓、社区公寓酒店与合租住宅载体及实测骑行时长。</p>
+        <div class="go">打开租房交互地图页 →</div>
+      </a>
+    </div>
+  </div>
+</body>
+</html>

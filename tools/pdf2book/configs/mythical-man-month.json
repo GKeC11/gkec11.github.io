@@ -1,0 +1,202 @@
+{
+  "slug": "mythical-man-month",
+  "metadata": {
+    "title": "人月神话",
+    "subtitle": "软件工程管理经典名著（The Mythical Man-Month: Essays on Software Engineering, Anniversary Edition），完整收录原书 19 章、结束语及人月落地实战体验附录。",
+    "edition": "40周年中文纪念版",
+    "authors": ["[美] Frederick P. Brooks, Jr."],
+    "translators": ["UMLChina翻译组", "汪颖"],
+    "sourcePdfPath": "C:\\Users\\AX\\Downloads\\人月神话_40周年纪念版.pdf"
+  },
+  "layoutRules": {
+    "pageOffset": 21,
+    "leftMarginRatio": 0.165,
+    "rightMarginRatio": 0.835,
+    "topHeaderRatio": 0.088,
+    "minFigureAreaRatio": 0.006,
+    "skipRawTocBlocks": true,
+    "skipPdfPages": [1, 3, 5, 15, 16, 17, 18, 19, 20, 21]
+  },
+  "chapterRules": [
+    {
+      "id": "preface",
+      "title": "序言与导读（代序 / 20周年版序言 / 第1版序言）",
+      "englishTitle": "Prefaces & Forewords",
+      "startPdfPage": 2,
+      "endPdfPage": 14
+    },
+    {
+      "id": "ch01",
+      "chapterNumber": 1,
+      "title": "第 1 章 焦油坑",
+      "englishTitle": "The Tar Pit",
+      "startPdfPage": 22,
+      "endPdfPage": 31
+    },
+    {
+      "id": "ch02",
+      "chapterNumber": 2,
+      "title": "第 2 章 人月神话",
+      "englishTitle": "The Mythical Man-Month",
+      "startPdfPage": 32,
+      "endPdfPage": 47
+    },
+    {
+      "id": "ch03",
+      "chapterNumber": 3,
+      "title": "第 3 章 外科手术队伍",
+      "englishTitle": "The Surgical Team",
+      "startPdfPage": 48,
+      "endPdfPage": 59
+    },
+    {
+      "id": "ch04",
+      "chapterNumber": 4,
+      "title": "第 4 章 贵族专制、民主政治和系统设计",
+      "englishTitle": "Aristocracy, Democracy, and System Design",
+      "startPdfPage": 60,
+      "endPdfPage": 71
+    },
+    {
+      "id": "ch05",
+      "chapterNumber": 5,
+      "title": "第 5 章 画蛇添足",
+      "englishTitle": "The Second-System Effect",
+      "startPdfPage": 72,
+      "endPdfPage": 79
+    },
+    {
+      "id": "ch06",
+      "chapterNumber": 6,
+      "title": "第 6 章 贯彻执行",
+      "englishTitle": "Passing the Word",
+      "startPdfPage": 80,
+      "endPdfPage": 91
+    },
+    {
+      "id": "ch07",
+      "chapterNumber": 7,
+      "title": "第 7 章 为什么巴比伦塔会失败",
+      "englishTitle": "Why Did the Tower of Babel Fail?",
+      "startPdfPage": 92,
+      "endPdfPage": 105
+    },
+    {
+      "id": "ch08",
+      "chapterNumber": 8,
+      "title": "第 8 章 胸有成竹",
+      "englishTitle": "Calling the Shot",
+      "startPdfPage": 106,
+      "endPdfPage": 115
+    },
+    {
+      "id": "ch09",
+      "chapterNumber": 9,
+      "title": "第 9 章 削足适履",
+      "englishTitle": "Ten Pounds in a Five-Pound Sack",
+      "startPdfPage": 116,
+      "endPdfPage": 125
+    },
+    {
+      "id": "ch10",
+      "chapterNumber": 10,
+      "title": "第 10 章 提纲挈领",
+      "englishTitle": "The Documentary Hypothesis",
+      "startPdfPage": 126,
+      "endPdfPage": 133
+    },
+    {
+      "id": "ch11",
+      "chapterNumber": 11,
+      "title": "第 11 章 未雨绸缪",
+      "englishTitle": "Plan to Throw One Away",
+      "startPdfPage": 134,
+      "endPdfPage": 145
+    },
+    {
+      "id": "ch12",
+      "chapterNumber": 12,
+      "title": "第 12 章 干将莫邪",
+      "englishTitle": "Sharp Tools",
+      "startPdfPage": 146,
+      "endPdfPage": 159
+    },
+    {
+      "id": "ch13",
+      "chapterNumber": 13,
+      "title": "第 13 章 整体部分",
+      "englishTitle": "The Whole and the Parts",
+      "startPdfPage": 160,
+      "endPdfPage": 173
+    },
+    {
+      "id": "ch14",
+      "chapterNumber": 14,
+      "title": "第 14 章 祸起萧墙",
+      "englishTitle": "Hatching a Catastrophe",
+      "startPdfPage": 174,
+      "endPdfPage": 185
+    },
+    {
+      "id": "ch15",
+      "chapterNumber": 15,
+      "title": "第 15 章 另外一面",
+      "englishTitle": "The Other Face",
+      "startPdfPage": 186,
+      "endPdfPage": 201
+    },
+    {
+      "id": "ch16",
+      "chapterNumber": 16,
+      "title": "第 16 章 没有银弹——软件工程中的根本和次要问题",
+      "englishTitle": "No Silver Bullet — Essence and Accident in Software Engineering",
+      "startPdfPage": 202,
+      "endPdfPage": 229
+    },
+    {
+      "id": "ch17",
+      "chapterNumber": 17,
+      "title": "第 17 章 再论“没有银弹”",
+      "englishTitle": "“No Silver Bullet” Refired",
+      "startPdfPage": 230,
+      "endPdfPage": 251
+    },
+    {
+      "id": "ch18",
+      "chapterNumber": 18,
+      "title": "第 18 章 《人月神话》的观点：是与非",
+      "englishTitle": "Propositions of The Mythical Man-Month: True or False?",
+      "startPdfPage": 252,
+      "endPdfPage": 277
+    },
+    {
+      "id": "ch19",
+      "chapterNumber": 19,
+      "title": "第 19 章 20 年后的《人月神话》",
+      "englishTitle": "The Mythical Man-Month after 20 Years",
+      "startPdfPage": 278,
+      "endPdfPage": 313
+    },
+    {
+      "id": "epilogue",
+      "title": "结束语：令人向往、激动人心和充满乐趣的 50 年",
+      "englishTitle": "Epilogue: Fifty Years of Wonder, Excitement, and Joy",
+      "startPdfPage": 314,
+      "endPdfPage": 315
+    },
+    {
+      "id": "references",
+      "title": "注解与参考文献",
+      "englishTitle": "Notes and References",
+      "startPdfPage": 316,
+      "endPdfPage": 335
+    },
+    {
+      "id": "appendix",
+      "title": "附录：人月落地实战体验",
+      "englishTitle": "Appendix: Practical Perspectives on The Mythical Man-Month",
+      "startPdfPage": 336,
+      "endPdfPage": 390
+    }
+  ]
+}

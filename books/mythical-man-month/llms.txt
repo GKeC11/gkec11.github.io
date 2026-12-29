@@ -1,0 +1,33 @@
+# 人月神话（40周年中文纪念版）
+
+> 作者：[美] Frederick P. Brooks, Jr. | 译者：UMLChina翻译组, 汪颖。软件工程管理经典名著（The Mythical Man-Month: Essays on Software Engineering, Anniversary Edition），完整收录原书 19 章、结束语及人月落地实战体验附录。
+
+## Full Corpus
+
+- [全书完整纯净 Markdown (full.md)](/books/mythical-man-month/full.md): 包含全书所有章节正文、表格、插图路径与原书印制页码 `[P.xx]` 标记，适合 AI 一次性或分段精读
+
+## Chapters
+
+- [序言与导读（代序 / 20周年版序言 / 第1版序言）](/books/mythical-man-month/preface.html): 前言扫描页 2–14
+- [第 1 章 焦油坑](/books/mythical-man-month/ch01.html): 原书 P.1–10
+- [第 2 章 人月神话](/books/mythical-man-month/ch02.html): 原书 P.11–26
+- [第 3 章 外科手术队伍](/books/mythical-man-month/ch03.html): 原书 P.27–38
+- [第 4 章 贵族专制、民主政治和系统设计](/books/mythical-man-month/ch04.html): 原书 P.39–50
+- [第 5 章 画蛇添足](/books/mythical-man-month/ch05.html): 原书 P.51–58
+- [第 6 章 贯彻执行](/books/mythical-man-month/ch06.html): 原书 P.59–70
+- [第 7 章 为什么巴比伦塔会失败](/books/mythical-man-month/ch07.html): 原书 P.71–84
+- [第 8 章 胸有成竹](/books/mythical-man-month/ch08.html): 原书 P.85–94
+- [第 9 章 削足适履](/books/mythical-man-month/ch09.html): 原书 P.95–104
+- [第 10 章 提纲挈领](/books/mythical-man-month/ch10.html): 原书 P.105–112
+- [第 11 章 未雨绸缪](/books/mythical-man-month/ch11.html): 原书 P.113–124
+- [第 12 章 干将莫邪](/books/mythical-man-month/ch12.html): 原书 P.125–138
+- [第 13 章 整体部分](/books/mythical-man-month/ch13.html): 原书 P.139–152
+- [第 14 章 祸起萧墙](/books/mythical-man-month/ch14.html): 原书 P.153–164
+- [第 15 章 另外一面](/books/mythical-man-month/ch15.html): 原书 P.165–180
+- [第 16 章 没有银弹——软件工程中的根本和次要问题](/books/mythical-man-month/ch16.html): 原书 P.181–208
+- [第 17 章 再论“没有银弹”](/books/mythical-man-month/ch17.html): 原书 P.209–230
+- [第 18 章 《人月神话》的观点：是与非](/books/mythical-man-month/ch18.html): 原书 P.231–256
+- [第 19 章 20 年后的《人月神话》](/books/mythical-man-month/ch19.html): 原书 P.257–292
+- [结束语：令人向往、激动人心和充满乐趣的 50 年](/books/mythical-man-month/epilogue.html): 原书 P.293–294
+- [注解与参考文献](/books/mythical-man-month/references.html): 原书 P.295–314
+- [附录：人月落地实战体验](/books/mythical-man-month/appendix.html): 原书 P.315–369

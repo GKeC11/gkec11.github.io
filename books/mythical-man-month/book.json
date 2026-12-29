@@ -1,0 +1,1853 @@
+{
+  "slug": "mythical-man-month",
+  "metadata": {
+    "title": "人月神话",
+    "subtitle": "软件工程管理经典名著（The Mythical Man-Month: Essays on Software Engineering, Anniversary Edition），完整收录原书 19 章、结束语及人月落地实战体验附录。",
+    "edition": "40周年中文纪念版",
+    "authors": [
+      "[美] Frederick P. Brooks, Jr."
+    ],
+    "translators": [
+      "UMLChina翻译组",
+      "汪颖"
+    ],
+    "sourcePdfPath": "C:\\Users\\AX\\Downloads\\人月神话_40周年纪念版.pdf"
+  },
+  "totalSourcePages": 390,
+  "chapters": [
+    {
+      "id": "preface",
+      "index": 0,
+      "chapterNumber": null,
+      "title": "序言与导读（代序 / 20周年版序言 / 第1版序言）",
+      "englishTitle": "Prefaces & Forewords",
+      "fileName": "preface.html",
+      "startPdfPage": 2,
+      "endPdfPage": 14,
+      "startBookPage": null,
+      "endBookPage": null,
+      "sections": [
+        {
+          "id": "sec-01-人月神话",
+          "title": "人月神话",
+          "level": 2,
+          "bookPage": null
+        },
+        {
+          "id": "sec-02-人月神话",
+          "title": "人月神话",
+          "level": 2,
+          "bookPage": null
+        },
+        {
+          "id": "sec-03-40-周年中文纪念版",
+          "title": "(40 周年中文纪念版)",
+          "level": 2,
+          "bookPage": null
+        },
+        {
+          "id": "sec-04-神品-代序",
+          "title": "神品——代序*",
+          "level": 2,
+          "bookPage": null
+        },
+        {
+          "id": "sec-05-20-周年纪念版序言",
+          "title": "20 周年纪念版序言",
+          "level": 2,
+          "bookPage": null
+        },
+        {
+          "id": "sec-06-第-1-版序言",
+          "title": "第 1 版序言",
+          "level": 2,
+          "bookPage": null
+        }
+      ],
+      "prevChapter": null,
+      "nextChapter": {
+        "id": "ch01",
+        "title": "第 1 章 焦油坑",
+        "fileName": "ch01.html"
+      }
+    },
+    {
+      "id": "ch01",
+      "index": 1,
+      "chapterNumber": 1,
+      "title": "第 1 章 焦油坑",
+      "englishTitle": "The Tar Pit",
+      "fileName": "ch01.html",
+      "startPdfPage": 22,
+      "endPdfPage": 31,
+      "startBookPage": 1,
+      "endBookPage": 10,
+      "sections": [
+        {
+          "id": "sec-01-编程系统产品",
+          "title": "编程系统产品",
+          "level": 2,
+          "bookPage": 4
+        },
+        {
+          "id": "sec-02-职业的乐趣",
+          "title": "职业的乐趣",
+          "level": 2,
+          "bookPage": 6
+        },
+        {
+          "id": "sec-03-职业的苦恼",
+          "title": "职业的苦恼",
+          "level": 2,
+          "bookPage": 8
+        }
+      ],
+      "prevChapter": {
+        "id": "preface",
+        "title": "序言与导读（代序 / 20周年版序言 / 第1版序言）",
+        "fileName": "preface.html"
+      },
+      "nextChapter": {
+        "id": "ch02",
+        "title": "第 2 章 人月神话",
+        "fileName": "ch02.html"
+      }
+    },
+    {
+      "id": "ch02",
+      "index": 2,
+      "chapterNumber": 2,
+      "title": "第 2 章 人月神话",
+      "englishTitle": "The Mythical Man-Month",
+      "fileName": "ch02.html",
+      "startPdfPage": 32,
+      "endPdfPage": 47,
+      "startBookPage": 11,
+      "endBookPage": 26,
+      "sections": [
+        {
+          "id": "sec-01-restaurant-antoine-fonde-en-1840",
+          "title": "Restaurant Antoine Fonde En 1840",
+          "level": 2,
+          "bookPage": 12
+        },
+        {
+          "id": "sec-02-新奥尔良市安托万餐厅的菜单",
+          "title": "新奥尔良市安托万餐厅的菜单",
+          "level": 2,
+          "bookPage": 12
+        },
+        {
+          "id": "sec-03-乐观主义",
+          "title": "乐观主义",
+          "level": 2,
+          "bookPage": 14
+        },
+        {
+          "id": "sec-04-人月",
+          "title": "人月",
+          "level": 2,
+          "bookPage": 16
+        },
+        {
+          "id": "sec-05-系统测试",
+          "title": "系统测试",
+          "level": 2,
+          "bookPage": 19
+        },
+        {
+          "id": "sec-06-1-3计划",
+          "title": "1/3计划",
+          "level": 2,
+          "bookPage": 20
+        },
+        {
+          "id": "sec-07-空泛的估算",
+          "title": "空泛的估算",
+          "level": 2,
+          "bookPage": 21
+        },
+        {
+          "id": "sec-08-重复产生的进度灾难",
+          "title": "重复产生的进度灾难",
+          "level": 2,
+          "bookPage": 22
+        }
+      ],
+      "prevChapter": {
+        "id": "ch01",
+        "title": "第 1 章 焦油坑",
+        "fileName": "ch01.html"
+      },
+      "nextChapter": {
+        "id": "ch03",
+        "title": "第 3 章 外科手术队伍",
+        "fileName": "ch03.html"
+      }
+    },
+    {
+      "id": "ch03",
+      "index": 3,
+      "chapterNumber": 3,
+      "title": "第 3 章 外科手术队伍",
+      "englishTitle": "The Surgical Team",
+      "fileName": "ch03.html",
+      "startPdfPage": 48,
+      "endPdfPage": 59,
+      "startBookPage": 27,
+      "endBookPage": 38,
+      "sections": [
+        {
+          "id": "sec-01-问题",
+          "title": "问题",
+          "level": 2,
+          "bookPage": 30
+        },
+        {
+          "id": "sec-02-mills-的建议",
+          "title": "Mills 的建议",
+          "level": 2,
+          "bookPage": 32
+        },
+        {
+          "id": "sec-03-如何运作",
+          "title": "如何运作",
+          "level": 2,
+          "bookPage": 35
+        },
+        {
+          "id": "sec-04-团队的扩建",
+          "title": "团队的扩建",
+          "level": 2,
+          "bookPage": 36
+        }
+      ],
+      "prevChapter": {
+        "id": "ch02",
+        "title": "第 2 章 人月神话",
+        "fileName": "ch02.html"
+      },
+      "nextChapter": {
+        "id": "ch04",
+        "title": "第 4 章 贵族专制、民主政治和系统设计",
+        "fileName": "ch04.html"
+      }
+    },
+    {
+      "id": "ch04",
+      "index": 4,
+      "chapterNumber": 4,
+      "title": "第 4 章 贵族专制、民主政治和系统设计",
+      "englishTitle": "Aristocracy, Democracy, and System Design",
+      "fileName": "ch04.html",
+      "startPdfPage": 60,
+      "endPdfPage": 71,
+      "startBookPage": 39,
+      "endBookPage": 50,
+      "sections": [
+        {
+          "id": "sec-01-概念的完整性",
+          "title": "概念的完整性",
+          "level": 2,
+          "bookPage": 42
+        },
+        {
+          "id": "sec-02-获得概念的完整性",
+          "title": "获得概念的完整性",
+          "level": 2,
+          "bookPage": 43
+        },
+        {
+          "id": "sec-03-贵族专制统治和民主政治",
+          "title": "贵族专制统治和民主政治",
+          "level": 2,
+          "bookPage": 44
+        },
+        {
+          "id": "sec-04-在等待时-实现人员应该做什么",
+          "title": "在等待时，实现人员应该做什么",
+          "level": 2,
+          "bookPage": 47
+        }
+      ],
+      "prevChapter": {
+        "id": "ch03",
+        "title": "第 3 章 外科手术队伍",
+        "fileName": "ch03.html"
+      },
+      "nextChapter": {
+        "id": "ch05",
+        "title": "第 5 章 画蛇添足",
+        "fileName": "ch05.html"
+      }
+    },
+    {
+      "id": "ch05",
+      "index": 5,
+      "chapterNumber": 5,
+      "title": "第 5 章 画蛇添足",
+      "englishTitle": "The Second-System Effect",
+      "fileName": "ch05.html",
+      "startPdfPage": 72,
+      "endPdfPage": 79,
+      "startBookPage": 51,
+      "endBookPage": 58,
+      "sections": [
+        {
+          "id": "sec-01-结构师的交互准则和机制",
+          "title": "结构师的交互准则和机制",
+          "level": 2,
+          "bookPage": 54
+        },
+        {
+          "id": "sec-02-自律-开发第二个系统所带来的后果",
+          "title": "自律——开发第二个系统所带来的后果",
+          "level": 2,
+          "bookPage": 55
+        }
+      ],
+      "prevChapter": {
+        "id": "ch04",
+        "title": "第 4 章 贵族专制、民主政治和系统设计",
+        "fileName": "ch04.html"
+      },
+      "nextChapter": {
+        "id": "ch06",
+        "title": "第 6 章 贯彻执行",
+        "fileName": "ch06.html"
+      }
+    },
+    {
+      "id": "ch06",
+      "index": 6,
+      "chapterNumber": 6,
+      "title": "第 6 章 贯彻执行",
+      "englishTitle": "Passing the Word",
+      "fileName": "ch06.html",
+      "startPdfPage": 80,
+      "endPdfPage": 91,
+      "startBookPage": 59,
+      "endBookPage": 70,
+      "sections": [
+        {
+          "id": "sec-01-文档化的规格说明-手册",
+          "title": "文档化的规格说明——手册",
+          "level": 2,
+          "bookPage": 62
+        },
+        {
+          "id": "sec-02-形式化定义",
+          "title": "形式化定义",
+          "level": 2,
+          "bookPage": 63
+        },
+        {
+          "id": "sec-03-直接整合",
+          "title": "直接整合",
+          "level": 2,
+          "bookPage": 66
+        },
+        {
+          "id": "sec-04-会议和大会",
+          "title": "会议和大会",
+          "level": 2,
+          "bookPage": 66
+        },
+        {
+          "id": "sec-05-多重实现",
+          "title": "多重实现",
+          "level": 2,
+          "bookPage": 68
+        },
+        {
+          "id": "sec-06-电话日志",
+          "title": "电话日志",
+          "level": 2,
+          "bookPage": 68
+        },
+        {
+          "id": "sec-07-产品测试",
+          "title": "产品测试",
+          "level": 2,
+          "bookPage": 69
+        }
+      ],
+      "prevChapter": {
+        "id": "ch05",
+        "title": "第 5 章 画蛇添足",
+        "fileName": "ch05.html"
+      },
+      "nextChapter": {
+        "id": "ch07",
+        "title": "第 7 章 为什么巴比伦塔会失败",
+        "fileName": "ch07.html"
+      }
+    },
+    {
+      "id": "ch07",
+      "index": 7,
+      "chapterNumber": 7,
+      "title": "第 7 章 为什么巴比伦塔会失败",
+      "englishTitle": "Why Did the Tower of Babel Fail?",
+      "fileName": "ch07.html",
+      "startPdfPage": 92,
+      "endPdfPage": 105,
+      "startBookPage": 71,
+      "endBookPage": 84,
+      "sections": [
+        {
+          "id": "sec-01-巴比伦塔的管理教训",
+          "title": "巴比伦塔的管理教训",
+          "level": 2,
+          "bookPage": 75
+        },
+        {
+          "id": "sec-02-大型编程项目中的交流",
+          "title": "大型编程项目中的交流",
+          "level": 2,
+          "bookPage": 76
+        },
+        {
+          "id": "sec-03-项目工作手册",
+          "title": "项目工作手册",
+          "level": 2,
+          "bookPage": 76
+        },
+        {
+          "id": "sec-04-大型编程项目的组织架构",
+          "title": "大型编程项目的组织架构",
+          "level": 2,
+          "bookPage": 80
+        }
+      ],
+      "prevChapter": {
+        "id": "ch06",
+        "title": "第 6 章 贯彻执行",
+        "fileName": "ch06.html"
+      },
+      "nextChapter": {
+        "id": "ch08",
+        "title": "第 8 章 胸有成竹",
+        "fileName": "ch08.html"
+      }
+    },
+    {
+      "id": "ch08",
+      "index": 8,
+      "chapterNumber": 8,
+      "title": "第 8 章 胸有成竹",
+      "englishTitle": "Calling the Shot",
+      "fileName": "ch08.html",
+      "startPdfPage": 106,
+      "endPdfPage": 115,
+      "startBookPage": 85,
+      "endBookPage": 94,
+      "sections": [
+        {
+          "id": "sec-01-portman-的数据",
+          "title": "Portman 的数据",
+          "level": 2,
+          "bookPage": 89
+        },
+        {
+          "id": "sec-02-aron的数据",
+          "title": "Aron的数据",
+          "level": 2,
+          "bookPage": 90
+        },
+        {
+          "id": "sec-03-harr的数据",
+          "title": "Harr的数据",
+          "level": 2,
+          "bookPage": 90
+        },
+        {
+          "id": "sec-04-os-360-的数据",
+          "title": "OS/360 的数据",
+          "level": 2,
+          "bookPage": 92
+        },
+        {
+          "id": "sec-05-corbató的数据",
+          "title": "Corbató的数据",
+          "level": 2,
+          "bookPage": 93
+        }
+      ],
+      "prevChapter": {
+        "id": "ch07",
+        "title": "第 7 章 为什么巴比伦塔会失败",
+        "fileName": "ch07.html"
+      },
+      "nextChapter": {
+        "id": "ch09",
+        "title": "第 9 章 削足适履",
+        "fileName": "ch09.html"
+      }
+    },
+    {
+      "id": "ch09",
+      "index": 9,
+      "chapterNumber": 9,
+      "title": "第 9 章 削足适履",
+      "englishTitle": "Ten Pounds in a Five-Pound Sack",
+      "fileName": "ch09.html",
+      "startPdfPage": 116,
+      "endPdfPage": 125,
+      "startBookPage": 95,
+      "endBookPage": 104,
+      "sections": [
+        {
+          "id": "sec-01-他应该瞪大眼睛紧盯着诺亚-然后-好好学习一下-看他们当时是怎样把",
+          "title": "他应该瞪大眼睛紧盯着诺亚，然后……好好学习一下，看他们当时是怎样把那么多东西塞进一个小小的方舟上的。",
+          "level": 2,
+          "bookPage": 97
+        },
+        {
+          "id": "sec-02-the-author-should-gaze-at-noah-a",
+          "title": "The author should gaze at Noah, and ...learn, as they did in the Ark, to crowd a great deal of matter into a very small compass.",
+          "level": 2,
+          "bookPage": 97
+        },
+        {
+          "id": "sec-03-作为成本的程序空间",
+          "title": "作为成本的程序空间",
+          "level": 2,
+          "bookPage": 98
+        },
+        {
+          "id": "sec-04-规模控制",
+          "title": "规模控制",
+          "level": 2,
+          "bookPage": 99
+        },
+        {
+          "id": "sec-05-空间技能",
+          "title": "空间技能",
+          "level": 2,
+          "bookPage": 100
+        },
+        {
+          "id": "sec-06-数据的表现形式是编程的根本",
+          "title": "数据的表现形式是编程的根本",
+          "level": 2,
+          "bookPage": 102
+        }
+      ],
+      "prevChapter": {
+        "id": "ch08",
+        "title": "第 8 章 胸有成竹",
+        "fileName": "ch08.html"
+      },
+      "nextChapter": {
+        "id": "ch10",
+        "title": "第 10 章 提纲挈领",
+        "fileName": "ch10.html"
+      }
+    },
+    {
+      "id": "ch10",
+      "index": 10,
+      "chapterNumber": 10,
+      "title": "第 10 章 提纲挈领",
+      "englishTitle": "The Documentary Hypothesis",
+      "fileName": "ch10.html",
+      "startPdfPage": 126,
+      "endPdfPage": 133,
+      "startBookPage": 105,
+      "endBookPage": 112,
+      "sections": [
+        {
+          "id": "sec-01-计算机产品的文档",
+          "title": "计算机产品的文档",
+          "level": 2,
+          "bookPage": 108
+        },
+        {
+          "id": "sec-02-组织结构图",
+          "title": "组织结构图",
+          "level": 2,
+          "bookPage": 109
+        },
+        {
+          "id": "sec-03-大学科系的文档",
+          "title": "大学科系的文档",
+          "level": 2,
+          "bookPage": 110
+        },
+        {
+          "id": "sec-04-软件项目的文档",
+          "title": "软件项目的文档",
+          "level": 2,
+          "bookPage": 110
+        },
+        {
+          "id": "sec-05-为什么要有正式的文档",
+          "title": "为什么要有正式的文档",
+          "level": 2,
+          "bookPage": 111
+        }
+      ],
+      "prevChapter": {
+        "id": "ch09",
+        "title": "第 9 章 削足适履",
+        "fileName": "ch09.html"
+      },
+      "nextChapter": {
+        "id": "ch11",
+        "title": "第 11 章 未雨绸缪",
+        "fileName": "ch11.html"
+      }
+    },
+    {
+      "id": "ch11",
+      "index": 11,
+      "chapterNumber": 11,
+      "title": "第 11 章 未雨绸缪",
+      "englishTitle": "Plan to Throw One Away",
+      "fileName": "ch11.html",
+      "startPdfPage": 134,
+      "endPdfPage": 145,
+      "startBookPage": 113,
+      "endBookPage": 124,
+      "sections": [
+        {
+          "id": "sec-01-试验性工厂和增大规模",
+          "title": "试验性工厂和增大规模",
+          "level": 2,
+          "bookPage": 116
+        },
+        {
+          "id": "sec-02-唯一不变的就是变化本身",
+          "title": "唯一不变的就是变化本身",
+          "level": 2,
+          "bookPage": 117
+        },
+        {
+          "id": "sec-03-为变更设计系统",
+          "title": "为变更设计系统",
+          "level": 2,
+          "bookPage": 117
+        },
+        {
+          "id": "sec-04-为变更计划组织架构",
+          "title": "为变更计划组织架构",
+          "level": 2,
+          "bookPage": 118
+        },
+        {
+          "id": "sec-05-前进两步-后退一步",
+          "title": "前进两步，后退一步",
+          "level": 2,
+          "bookPage": 120
+        },
+        {
+          "id": "sec-06-前进一步-后退一步",
+          "title": "前进一步，后退一步",
+          "level": 2,
+          "bookPage": 122
+        }
+      ],
+      "prevChapter": {
+        "id": "ch10",
+        "title": "第 10 章 提纲挈领",
+        "fileName": "ch10.html"
+      },
+      "nextChapter": {
+        "id": "ch12",
+        "title": "第 12 章 干将莫邪",
+        "fileName": "ch12.html"
+      }
+    },
+    {
+      "id": "ch12",
+      "index": 12,
+      "chapterNumber": 12,
+      "title": "第 12 章 干将莫邪",
+      "englishTitle": "Sharp Tools",
+      "fileName": "ch12.html",
+      "startPdfPage": 146,
+      "endPdfPage": 159,
+      "startBookPage": 125,
+      "endBookPage": 138,
+      "sections": [
+        {
+          "id": "sec-01-目标机器",
+          "title": "目标机器",
+          "level": 2,
+          "bookPage": 129
+        },
+        {
+          "id": "sec-02-辅助机器和数据服务",
+          "title": "辅助机器和数据服务",
+          "level": 2,
+          "bookPage": 131
+        },
+        {
+          "id": "sec-03-高级语言和交互式编程",
+          "title": "高级语言和交互式编程",
+          "level": 2,
+          "bookPage": 134
+        }
+      ],
+      "prevChapter": {
+        "id": "ch11",
+        "title": "第 11 章 未雨绸缪",
+        "fileName": "ch11.html"
+      },
+      "nextChapter": {
+        "id": "ch13",
+        "title": "第 13 章 整体部分",
+        "fileName": "ch13.html"
+      }
+    },
+    {
+      "id": "ch13",
+      "index": 13,
+      "chapterNumber": 13,
+      "title": "第 13 章 整体部分",
+      "englishTitle": "The Whole and the Parts",
+      "fileName": "ch13.html",
+      "startPdfPage": 160,
+      "endPdfPage": 173,
+      "startBookPage": 139,
+      "endBookPage": 152,
+      "sections": [
+        {
+          "id": "sec-01-剔除-bug-的设计",
+          "title": "剔除 bug 的设计",
+          "level": 2,
+          "bookPage": 142
+        },
+        {
+          "id": "sec-02-构件单元调试",
+          "title": "构件单元调试",
+          "level": 2,
+          "bookPage": 144
+        },
+        {
+          "id": "sec-03-系统集成调试",
+          "title": "系统集成调试",
+          "level": 2,
+          "bookPage": 147
+        }
+      ],
+      "prevChapter": {
+        "id": "ch12",
+        "title": "第 12 章 干将莫邪",
+        "fileName": "ch12.html"
+      },
+      "nextChapter": {
+        "id": "ch14",
+        "title": "第 14 章 祸起萧墙",
+        "fileName": "ch14.html"
+      }
+    },
+    {
+      "id": "ch14",
+      "index": 14,
+      "chapterNumber": 14,
+      "title": "第 14 章 祸起萧墙",
+      "englishTitle": "Hatching a Catastrophe",
+      "fileName": "ch14.html",
+      "startPdfPage": 174,
+      "endPdfPage": 185,
+      "startBookPage": 153,
+      "endBookPage": 164,
+      "sections": [
+        {
+          "id": "sec-01-祸起萧墙",
+          "title": "祸起萧墙",
+          "level": 2,
+          "bookPage": 153
+        },
+        {
+          "id": "sec-02-里程碑还是沉重的负担",
+          "title": "里程碑还是沉重的负担",
+          "level": 2,
+          "bookPage": 156
+        },
+        {
+          "id": "sec-03-其他的部分反正会落后",
+          "title": "“其他的部分反正会落后”",
+          "level": 2,
+          "bookPage": 158
+        },
+        {
+          "id": "sec-04-地毯的下面",
+          "title": "地毯的下面",
+          "level": 2,
+          "bookPage": 159
+        }
+      ],
+      "prevChapter": {
+        "id": "ch13",
+        "title": "第 13 章 整体部分",
+        "fileName": "ch13.html"
+      },
+      "nextChapter": {
+        "id": "ch15",
+        "title": "第 15 章 另外一面",
+        "fileName": "ch15.html"
+      }
+    },
+    {
+      "id": "ch15",
+      "index": 15,
+      "chapterNumber": 15,
+      "title": "第 15 章 另外一面",
+      "englishTitle": "The Other Face",
+      "fileName": "ch15.html",
+      "startPdfPage": 186,
+      "endPdfPage": 201,
+      "startBookPage": 165,
+      "endBookPage": 180,
+      "sections": [
+        {
+          "id": "sec-01-需要什么样的文档",
+          "title": "需要什么样的文档",
+          "level": 2,
+          "bookPage": 169
+        },
+        {
+          "id": "sec-02-流程图",
+          "title": "流程图",
+          "level": 2,
+          "bookPage": 171
+        },
+        {
+          "id": "sec-03-自文档化的程序",
+          "title": "自文档化的程序",
+          "level": 2,
+          "bookPage": 175
+        }
+      ],
+      "prevChapter": {
+        "id": "ch14",
+        "title": "第 14 章 祸起萧墙",
+        "fileName": "ch14.html"
+      },
+      "nextChapter": {
+        "id": "ch16",
+        "title": "第 16 章 没有银弹——软件工程中的根本和次要问题",
+        "fileName": "ch16.html"
+      }
+    },
+    {
+      "id": "ch16",
+      "index": 16,
+      "chapterNumber": 16,
+      "title": "第 16 章 没有银弹——软件工程中的根本和次要问题",
+      "englishTitle": "No Silver Bullet — Essence and Accident in Software Engineering",
+      "fileName": "ch16.html",
+      "startPdfPage": 202,
+      "endPdfPage": 229,
+      "startBookPage": 181,
+      "endBookPage": 208,
+      "sections": [
+        {
+          "id": "sec-01-摘要-1",
+          "title": "摘要[1]",
+          "level": 2,
+          "bookPage": 184
+        },
+        {
+          "id": "sec-02-介绍",
+          "title": "介绍",
+          "level": 2,
+          "bookPage": 184
+        },
+        {
+          "id": "sec-03-根本困难",
+          "title": "根本困难",
+          "level": 2,
+          "bookPage": 185
+        },
+        {
+          "id": "sec-04-以往解决次要困难的一些突破",
+          "title": "以往解决次要困难的一些突破",
+          "level": 2,
+          "bookPage": 190
+        },
+        {
+          "id": "sec-05-银弹的希望",
+          "title": "银弹的希望",
+          "level": 2,
+          "bookPage": 192
+        },
+        {
+          "id": "sec-06-针对概念上根本问题的颇具前途的方法",
+          "title": "针对概念上根本问题的颇具前途的方法",
+          "level": 2,
+          "bookPage": 200
+        }
+      ],
+      "prevChapter": {
+        "id": "ch15",
+        "title": "第 15 章 另外一面",
+        "fileName": "ch15.html"
+      },
+      "nextChapter": {
+        "id": "ch17",
+        "title": "第 17 章 再论“没有银弹”",
+        "fileName": "ch17.html"
+      }
+    },
+    {
+      "id": "ch17",
+      "index": 17,
+      "chapterNumber": 17,
+      "title": "第 17 章 再论“没有银弹”",
+      "englishTitle": "“No Silver Bullet” Refired",
+      "fileName": "ch17.html",
+      "startPdfPage": 230,
+      "endPdfPage": 251,
+      "startBookPage": 209,
+      "endBookPage": 230,
+      "sections": [
+        {
+          "id": "sec-01-人狼和其他恐怖传说",
+          "title": "人狼和其他恐怖传说",
+          "level": 2,
+          "bookPage": 212
+        },
+        {
+          "id": "sec-02-存在着银弹-就在这里",
+          "title": "存在着银弹——就在这里",
+          "level": 2,
+          "bookPage": 212
+        },
+        {
+          "id": "sec-03-含糊的表达将会导致误解",
+          "title": "含糊的表达将会导致误解",
+          "level": 2,
+          "bookPage": 213
+        },
+        {
+          "id": "sec-04-harel-的分析",
+          "title": "Harel 的分析",
+          "level": 2,
+          "bookPage": 216
+        },
+        {
+          "id": "sec-05-jones-的观点-质量带来生产率",
+          "title": "Jones 的观点——质量带来生产率",
+          "level": 2,
+          "bookPage": 221
+        },
+        {
+          "id": "sec-06-那么-生产率的情形如何",
+          "title": "那么，生产率的情形如何",
+          "level": 2,
+          "bookPage": 222
+        },
+        {
+          "id": "sec-07-面向对象编程-这颗铜质子弹可以吗",
+          "title": "面向对象编程——这颗铜质子弹可以吗",
+          "level": 2,
+          "bookPage": 223
+        },
+        {
+          "id": "sec-08-重用的情况怎样",
+          "title": "重用的情况怎样",
+          "level": 2,
+          "bookPage": 225
+        },
+        {
+          "id": "sec-09-parnas-写道",
+          "title": "Parnas 写道:",
+          "level": 2,
+          "bookPage": 227
+        },
+        {
+          "id": "sec-10-学习大量的词汇-对软件重用的一个可预见但还没有被预言的问题",
+          "title": "学习大量的词汇——对软件重用的一个可预见但还没有被预言的问题",
+          "level": 2,
+          "bookPage": 228
+        },
+        {
+          "id": "sec-11-子弹的本质-形势没有发生改变",
+          "title": "子弹的本质——形势没有发生改变",
+          "level": 2,
+          "bookPage": 229
+        }
+      ],
+      "prevChapter": {
+        "id": "ch16",
+        "title": "第 16 章 没有银弹——软件工程中的根本和次要问题",
+        "fileName": "ch16.html"
+      },
+      "nextChapter": {
+        "id": "ch18",
+        "title": "第 18 章 《人月神话》的观点：是与非",
+        "fileName": "ch18.html"
+      }
+    },
+    {
+      "id": "ch18",
+      "index": 18,
+      "chapterNumber": 18,
+      "title": "第 18 章 《人月神话》的观点：是与非",
+      "englishTitle": "Propositions of The Mythical Man-Month: True or False?",
+      "fileName": "ch18.html",
+      "startPdfPage": 252,
+      "endPdfPage": 277,
+      "startBookPage": 231,
+      "endBookPage": 256,
+      "sections": [
+        {
+          "id": "sec-01-第-18-章-人月神话-的观点-是与非",
+          "title": "第 18 章 《人月神话》 的观点:是与非",
+          "level": 2,
+          "bookPage": 231
+        },
+        {
+          "id": "sec-02-我们理解也好-不理解也好-描述都应该简短精练",
+          "title": "我们理解也好，不理解也好，描述都应该简短精练。",
+          "level": 2,
+          "bookPage": 233
+        },
+        {
+          "id": "sec-03-第1章-焦油坑",
+          "title": "第1章 焦油坑",
+          "level": 2,
+          "bookPage": 234
+        },
+        {
+          "id": "sec-04-第2章-人月神话",
+          "title": "第2章 人月神话",
+          "level": 2,
+          "bookPage": 235
+        },
+        {
+          "id": "sec-05-第-3-章-外科手术队伍",
+          "title": "第 3 章 外科手术队伍",
+          "level": 2,
+          "bookPage": 236
+        },
+        {
+          "id": "sec-06-第-4-章-贵族专制-民主政治和系统设计",
+          "title": "第 4 章 贵族专制、民主政治和系统设计",
+          "level": 2,
+          "bookPage": 237
+        },
+        {
+          "id": "sec-07-第-5-章-画蛇添足",
+          "title": "第 5 章 画蛇添足",
+          "level": 2,
+          "bookPage": 238
+        },
+        {
+          "id": "sec-08-第6章-贯彻执行",
+          "title": "第6章 贯彻执行",
+          "level": 2,
+          "bookPage": 239
+        },
+        {
+          "id": "sec-09-第-7-章-为什么巴比伦塔会失败",
+          "title": "第 7 章 为什么巴比伦塔会失败",
+          "level": 2,
+          "bookPage": 240
+        },
+        {
+          "id": "sec-10-交流",
+          "title": "交流",
+          "level": 2,
+          "bookPage": 240
+        },
+        {
+          "id": "sec-11-项目工作手册",
+          "title": "项目工作手册",
+          "level": 2,
+          "bookPage": 240
+        },
+        {
+          "id": "sec-12-第8章-胸有成竹",
+          "title": "第8章 胸有成竹",
+          "level": 2,
+          "bookPage": 242
+        },
+        {
+          "id": "sec-13-第9章-削足适履",
+          "title": "第9章 削足适履",
+          "level": 2,
+          "bookPage": 243
+        },
+        {
+          "id": "sec-14-第-10-章-提纲挈领",
+          "title": "第 10 章 提纲挈领",
+          "level": 2,
+          "bookPage": 245
+        },
+        {
+          "id": "sec-15-第11章-未雨绸缪",
+          "title": "第11章 未雨绸缪",
+          "level": 2,
+          "bookPage": 246
+        },
+        {
+          "id": "sec-16-为变更计划组织架构",
+          "title": "为变更计划组织架构",
+          "level": 2,
+          "bookPage": 247
+        },
+        {
+          "id": "sec-17-前进两步-后退一步-程序维护",
+          "title": "前进两步，后退一步——程序维护",
+          "level": 2,
+          "bookPage": 248
+        },
+        {
+          "id": "sec-18-前进一步-后退一步-系统熵随时间增加",
+          "title": "前进一步，后退一步——系统熵随时间增加",
+          "level": 2,
+          "bookPage": 249
+        },
+        {
+          "id": "sec-19-第-12-章-干将莫邪",
+          "title": "第 12 章 干将莫邪",
+          "level": 2,
+          "bookPage": 249
+        },
+        {
+          "id": "sec-20-高级语言",
+          "title": "高级语言",
+          "level": 2,
+          "bookPage": 250
+        },
+        {
+          "id": "sec-21-交互式编程",
+          "title": "交互式编程",
+          "level": 2,
+          "bookPage": 251
+        },
+        {
+          "id": "sec-22-第-13-章-整体部分",
+          "title": "第 13 章 整体部分",
+          "level": 2,
+          "bookPage": 251
+        },
+        {
+          "id": "sec-23-第-14-章-祸起萧墙",
+          "title": "第 14 章 祸起萧墙",
+          "level": 2,
+          "bookPage": 253
+        },
+        {
+          "id": "sec-24-第-15-章-另外一面",
+          "title": "第 15 章 另外一面",
+          "level": 2,
+          "bookPage": 255
+        },
+        {
+          "id": "sec-25-第1版结束语",
+          "title": "第1版结束语",
+          "level": 2,
+          "bookPage": 256
+        }
+      ],
+      "prevChapter": {
+        "id": "ch17",
+        "title": "第 17 章 再论“没有银弹”",
+        "fileName": "ch17.html"
+      },
+      "nextChapter": {
+        "id": "ch19",
+        "title": "第 19 章 20 年后的《人月神话》",
+        "fileName": "ch19.html"
+      }
+    },
+    {
+      "id": "ch19",
+      "index": 19,
+      "chapterNumber": 19,
+      "title": "第 19 章 20 年后的《人月神话》",
+      "englishTitle": "The Mythical Man-Month after 20 Years",
+      "fileName": "ch19.html",
+      "startPdfPage": 278,
+      "endPdfPage": 313,
+      "startBookPage": 257,
+      "endBookPage": 292,
+      "sections": [
+        {
+          "id": "sec-01-为什么要出版-20-周年纪念版本",
+          "title": "为什么要出版 20 周年纪念版本",
+          "level": 2,
+          "bookPage": 260
+        },
+        {
+          "id": "sec-02-核心观点-概念完整性和结构师",
+          "title": "核心观点——概念完整性和结构师",
+          "level": 2,
+          "bookPage": 261
+        },
+        {
+          "id": "sec-03-开发第二个系统所引起的后果-盲目的功能和频率猜测",
+          "title": "开发第二个系统所引起的后果——盲目的功能和频率猜测",
+          "level": 2,
+          "bookPage": 263
+        },
+        {
+          "id": "sec-04-图形界面的成功",
+          "title": "图形界面的成功",
+          "level": 2,
+          "bookPage": 265
+        },
+        {
+          "id": "sec-05-没有构建舍弃原型-瀑布模型是错误的",
+          "title": "没有构建舍弃原型——瀑布模型是错误的",
+          "level": 2,
+          "bookPage": 269
+        },
+        {
+          "id": "sec-06-增量开发模型更佳-渐进地精化",
+          "title": "增量开发模型更佳——渐进地精化",
+          "level": 2,
+          "bookPage": 272
+        },
+        {
+          "id": "sec-07-构建闭环的框架系统",
+          "title": "构建闭环的框架系统",
+          "level": 2,
+          "bookPage": 272
+        },
+        {
+          "id": "sec-08-parnas-产品族",
+          "title": "Parnas 产品族",
+          "level": 2,
+          "bookPage": 273
+        },
+        {
+          "id": "sec-09-microsoft-的-每晚重建-方法",
+          "title": "Microsoft 的 “每晚重建” 方法",
+          "level": 2,
+          "bookPage": 274
+        },
+        {
+          "id": "sec-10-增量式开发和快速原型",
+          "title": "增量式开发和快速原型",
+          "level": 2,
+          "bookPage": 275
+        },
+        {
+          "id": "sec-11-harel-将原型精彩地定义成",
+          "title": "Harel 将原型精彩地定义成:",
+          "level": 2,
+          "bookPage": 275
+        },
+        {
+          "id": "sec-12-关于信息隐藏-parnas-是正确的-我是错误的",
+          "title": "关于信息隐藏，Parnas 是正确的，我是错误的",
+          "level": 2,
+          "bookPage": 276
+        },
+        {
+          "id": "sec-13-人月到底有多少神话色彩-boehm-的模型和数据",
+          "title": "人月到底有多少神话色彩？ Boehm 的模型和数据",
+          "level": 2,
+          "bookPage": 278
+        },
+        {
+          "id": "sec-14-人就是一切-或者说-几乎是一切",
+          "title": "人就是一切(或者说，几乎是一切)",
+          "level": 2,
+          "bookPage": 280
+        },
+        {
+          "id": "sec-15-放弃权力的力量",
+          "title": "放弃权力的力量",
+          "level": 2,
+          "bookPage": 281
+        },
+        {
+          "id": "sec-16-schumacher-继续解释到",
+          "title": "Schumacher 继续解释到:",
+          "level": 2,
+          "bookPage": 282
+        },
+        {
+          "id": "sec-17-microsoft-的-jim-mccarthy-向我描述了他在",
+          "title": "Microsoft 的 Jim McCarthy 向我描述了他在解放团队方面的经验:",
+          "level": 2,
+          "bookPage": 282
+        },
+        {
+          "id": "sec-18-最令人惊讶的新事物是什么-数百万的计算机",
+          "title": "最令人惊讶的新事物是什么？数百万的计算机",
+          "level": 2,
+          "bookPage": 283
+        },
+        {
+          "id": "sec-19-满足人们对创造的渴望-21",
+          "title": "- 满足人们对创造的渴望。[21]",
+          "level": 2,
+          "bookPage": 284
+        },
+        {
+          "id": "sec-20-全新的软件产业-塑料薄膜包装的成品软件",
+          "title": "全新的软件产业——塑料薄膜包装的成品软件",
+          "level": 2,
+          "bookPage": 286
+        },
+        {
+          "id": "sec-21-买来开发-使用塑料包装的成品软件包作为构件",
+          "title": "买来开发——使用塑料包装的成品软件包作为构件",
+          "level": 2,
+          "bookPage": 288
+        },
+        {
+          "id": "sec-22-软件工程的状态和未来",
+          "title": "软件工程的状态和未来",
+          "level": 2,
+          "bookPage": 290
+        }
+      ],
+      "prevChapter": {
+        "id": "ch18",
+        "title": "第 18 章 《人月神话》的观点：是与非",
+        "fileName": "ch18.html"
+      },
+      "nextChapter": {
+        "id": "epilogue",
+        "title": "结束语：令人向往、激动人心和充满乐趣的 50 年",
+        "fileName": "epilogue.html"
+      }
+    },
+    {
+      "id": "epilogue",
+      "index": 20,
+      "chapterNumber": null,
+      "title": "结束语：令人向往、激动人心和充满乐趣的 50 年",
+      "englishTitle": "Epilogue: Fifty Years of Wonder, Excitement, and Joy",
+      "fileName": "epilogue.html",
+      "startPdfPage": 314,
+      "endPdfPage": 315,
+      "startBookPage": 293,
+      "endBookPage": 294,
+      "sections": [
+        {
+          "id": "sec-01-激动人心和充满乐趣的-50-年",
+          "title": "激动人心和充满乐趣的 50 年",
+          "level": 2,
+          "bookPage": 293
+        }
+      ],
+      "prevChapter": {
+        "id": "ch19",
+        "title": "第 19 章 20 年后的《人月神话》",
+        "fileName": "ch19.html"
+      },
+      "nextChapter": {
+        "id": "references",
+        "title": "注解与参考文献",
+        "fileName": "references.html"
+      }
+    },
+    {
+      "id": "references",
+      "index": 21,
+      "chapterNumber": null,
+      "title": "注解与参考文献",
+      "englishTitle": "Notes and References",
+      "fileName": "references.html",
+      "startPdfPage": 316,
+      "endPdfPage": 335,
+      "startBookPage": 295,
+      "endBookPage": 314,
+      "sections": [
+        {
+          "id": "sec-01-第1章",
+          "title": "第1章",
+          "level": 2,
+          "bookPage": 295
+        },
+        {
+          "id": "sec-02-第2章",
+          "title": "第2章",
+          "level": 2,
+          "bookPage": 295
+        },
+        {
+          "id": "sec-03-第3章",
+          "title": "第3章",
+          "level": 2,
+          "bookPage": 296
+        },
+        {
+          "id": "sec-04-第4章",
+          "title": "第4章",
+          "level": 2,
+          "bookPage": 296
+        },
+        {
+          "id": "sec-05-第5章",
+          "title": "第5章",
+          "level": 2,
+          "bookPage": 297
+        },
+        {
+          "id": "sec-06-第6章",
+          "title": "第6章",
+          "level": 2,
+          "bookPage": 297
+        },
+        {
+          "id": "sec-07-第7章",
+          "title": "第7章",
+          "level": 2,
+          "bookPage": 298
+        },
+        {
+          "id": "sec-08-第8章",
+          "title": "第8章",
+          "level": 2,
+          "bookPage": 299
+        },
+        {
+          "id": "sec-09-第9章",
+          "title": "第9章",
+          "level": 2,
+          "bookPage": 300
+        },
+        {
+          "id": "sec-10-第10章",
+          "title": "第10章",
+          "level": 2,
+          "bookPage": 300
+        },
+        {
+          "id": "sec-11-第11章",
+          "title": "第11章",
+          "level": 2,
+          "bookPage": 300
+        },
+        {
+          "id": "sec-12-第12章",
+          "title": "第12章",
+          "level": 2,
+          "bookPage": 301
+        },
+        {
+          "id": "sec-13-第13章",
+          "title": "第13章",
+          "level": 2,
+          "bookPage": 302
+        },
+        {
+          "id": "sec-14-第14章",
+          "title": "第14章",
+          "level": 2,
+          "bookPage": 304
+        },
+        {
+          "id": "sec-15-第-15-章",
+          "title": "第 15 章",
+          "level": 2,
+          "bookPage": 305
+        },
+        {
+          "id": "sec-16-第16章",
+          "title": "第16章",
+          "level": 2,
+          "bookPage": 305
+        },
+        {
+          "id": "sec-17-第17章",
+          "title": "第17章",
+          "level": 2,
+          "bookPage": 307
+        },
+        {
+          "id": "sec-18-3-许多来往信件-刊登在-computer-杂志-1987-年-",
+          "title": "3. 许多来往信件，刊登在 Computer 杂志，1987 年 7 月。",
+          "level": 2,
+          "bookPage": 307
+        },
+        {
+          "id": "sec-19-第18章",
+          "title": "第18章",
+          "level": 2,
+          "bookPage": 310
+        },
+        {
+          "id": "sec-20-第19章",
+          "title": "第19章",
+          "level": 2,
+          "bookPage": 310
+        }
+      ],
+      "prevChapter": {
+        "id": "epilogue",
+        "title": "结束语：令人向往、激动人心和充满乐趣的 50 年",
+        "fileName": "epilogue.html"
+      },
+      "nextChapter": {
+        "id": "appendix",
+        "title": "附录：人月落地实战体验",
+        "fileName": "appendix.html"
+      }
+    },
+    {
+      "id": "appendix",
+      "index": 22,
+      "chapterNumber": null,
+      "title": "附录：人月落地实战体验",
+      "englishTitle": "Appendix: Practical Perspectives on The Mythical Man-Month",
+      "fileName": "appendix.html",
+      "startPdfPage": 336,
+      "endPdfPage": 390,
+      "startBookPage": 315,
+      "endBookPage": 369,
+      "sections": [
+        {
+          "id": "sec-01-附录-人月落地实战体验",
+          "title": "附录:人月落地实战体验",
+          "level": 2,
+          "bookPage": 315
+        },
+        {
+          "id": "sec-02-一-名家谈人月",
+          "title": "一、名家谈人月",
+          "level": 2,
+          "bookPage": 317
+        },
+        {
+          "id": "sec-03-1-年金",
+          "title": "1. 年金",
+          "level": 2,
+          "bookPage": 317
+        },
+        {
+          "id": "sec-04-作者介绍",
+          "title": "作者介绍",
+          "level": 2,
+          "bookPage": 318
+        },
+        {
+          "id": "sec-05-2-人月神话-与实践",
+          "title": "2.《人月神话》与实践",
+          "level": 2,
+          "bookPage": 318
+        },
+        {
+          "id": "sec-06-adams-wang",
+          "title": "Adams Wang",
+          "level": 2,
+          "bookPage": 318
+        },
+        {
+          "id": "sec-07-团队组建",
+          "title": "团队组建",
+          "level": 2,
+          "bookPage": 319
+        },
+        {
+          "id": "sec-08-贯彻实施",
+          "title": "贯彻实施",
+          "level": 2,
+          "bookPage": 321
+        },
+        {
+          "id": "sec-09-面向变更的开发",
+          "title": "面向变更的开发",
+          "level": 2,
+          "bookPage": 323
+        },
+        {
+          "id": "sec-10-迭代开发",
+          "title": "迭代开发",
+          "level": 2,
+          "bookPage": 324
+        },
+        {
+          "id": "sec-11-项目计划",
+          "title": "项目计划",
+          "level": 2,
+          "bookPage": 326
+        },
+        {
+          "id": "sec-12-3-frank-chance-评人月",
+          "title": "3. Frank Chance 评人月",
+          "level": 2,
+          "bookPage": 327
+        },
+        {
+          "id": "sec-13-焦油坑",
+          "title": "焦油坑",
+          "level": 2,
+          "bookPage": 327
+        },
+        {
+          "id": "sec-14-a-程序",
+          "title": "(a) 程序",
+          "level": 2,
+          "bookPage": 328
+        },
+        {
+          "id": "sec-15-b-程序产品",
+          "title": "(b) 程序产品",
+          "level": 2,
+          "bookPage": 328
+        },
+        {
+          "id": "sec-16-c-程序系统组件",
+          "title": "(c) 程序系统组件",
+          "level": 2,
+          "bookPage": 328
+        },
+        {
+          "id": "sec-17-c-9-倍-a-的人力",
+          "title": "c=9 倍 a 的人力",
+          "level": 2,
+          "bookPage": 328
+        },
+        {
+          "id": "sec-18-小结",
+          "title": "小结",
+          "level": 2,
+          "bookPage": 329
+        },
+        {
+          "id": "sec-19-4-软件尚方宝剑-silver-bullet-何在",
+          "title": "4. 软件尚方宝剑(Silver Bullet)何在",
+          "level": 2,
+          "bookPage": 330
+        },
+        {
+          "id": "sec-20-fred-brooks-和-brad-cox-的不同观点",
+          "title": "—Fred Brooks 和 Brad Cox 的不同观点",
+          "level": 2,
+          "bookPage": 330
+        },
+        {
+          "id": "sec-21-前言",
+          "title": "前言",
+          "level": 2,
+          "bookPage": 330
+        },
+        {
+          "id": "sec-22-介绍",
+          "title": "介绍",
+          "level": 2,
+          "bookPage": 330
+        },
+        {
+          "id": "sec-23-1975年",
+          "title": "1975年",
+          "level": 2,
+          "bookPage": 332
+        },
+        {
+          "id": "sec-24-这是该书名称的涵义",
+          "title": "这是该书名称的涵义。",
+          "level": 2,
+          "bookPage": 332
+        },
+        {
+          "id": "sec-25-1987年",
+          "title": "1987年",
+          "level": 2,
+          "bookPage": 333
+        },
+        {
+          "id": "sec-26-1990年",
+          "title": "1990年",
+          "level": 2,
+          "bookPage": 334
+        },
+        {
+          "id": "sec-27-1995-年",
+          "title": "1995 年",
+          "level": 2,
+          "bookPage": 336
+        },
+        {
+          "id": "sec-28-1995年底",
+          "title": "1995年底",
+          "level": 2,
+          "bookPage": 337
+        },
+        {
+          "id": "sec-29-结论",
+          "title": "结论",
+          "level": 2,
+          "bookPage": 338
+        },
+        {
+          "id": "sec-30-二-名著评人月",
+          "title": "二、名著评人月",
+          "level": 2,
+          "bookPage": 339
+        },
+        {
+          "id": "sec-31-一-中译本引用",
+          "title": "（一）中译本引用",
+          "level": 2,
+          "bookPage": 339
+        },
+        {
+          "id": "sec-32-karl-wiegers-process-impact-公司首席",
+          "title": "—Karl Wiegers, Process Impact 公司首席咨询顾问，软件工程大师",
+          "level": 2,
+          "bookPage": 341
+        },
+        {
+          "id": "sec-33-二-国外原版书引用",
+          "title": "(二) 国外原版书引用",
+          "level": 2,
+          "bookPage": 341
+        },
+        {
+          "id": "sec-34-michael-bolin-closure-the-defini",
+          "title": "Michael Bolin, Closure: The Definitive Guide, O'Reilly Media, 2010",
+          "level": 2,
+          "bookPage": 342
+        },
+        {
+          "id": "sec-35-三-读者感言",
+          "title": "三、读者感言",
+          "level": 2,
+          "bookPage": 351
+        },
+        {
+          "id": "sec-36-关于-人月神话-20周年纪念版",
+          "title": "——关于《人月神话》20周年纪念版",
+          "level": 2,
+          "bookPage": 351
+        },
+        {
+          "id": "sec-37-1-读书有感-人月神话",
+          "title": "1. 读书有感——人月神话",
+          "level": 2,
+          "bookPage": 351
+        },
+        {
+          "id": "sec-38-第一个关键-乐观",
+          "title": "第一个关键 乐观",
+          "level": 2,
+          "bookPage": 352
+        },
+        {
+          "id": "sec-39-第二个关键-人月",
+          "title": "第二个关键 人月",
+          "level": 2,
+          "bookPage": 352
+        },
+        {
+          "id": "sec-40-外科手术团队",
+          "title": "外科手术团队",
+          "level": 2,
+          "bookPage": 353
+        },
+        {
+          "id": "sec-41-2-我这几天很烦-产品概念完整性",
+          "title": "2. 我这几天很烦(产品概念完整性)",
+          "level": 2,
+          "bookPage": 353
+        },
+        {
+          "id": "sec-42-3-关于我们的思考-项目开发-及读-人月神话",
+          "title": "3. 关于我们的思考——“项目开发”及读《人月神话》",
+          "level": 2,
+          "bookPage": 355
+        },
+        {
+          "id": "sec-43-有感",
+          "title": "有感",
+          "level": 2,
+          "bookPage": 355
+        },
+        {
+          "id": "sec-44-四-完美与放弃",
+          "title": "四、完美与放弃",
+          "level": 2,
+          "bookPage": 355
+        },
+        {
+          "id": "sec-45-五-善于交流",
+          "title": "五、善于交流",
+          "level": 2,
+          "bookPage": 357
+        },
+        {
+          "id": "sec-46-九-结束语",
+          "title": "九、结束语",
+          "level": 2,
+          "bookPage": 357
+        },
+        {
+          "id": "sec-47-4-我的-人月神话",
+          "title": "4. 我的“人月神话”",
+          "level": 2,
+          "bookPage": 358
+        },
+        {
+          "id": "sec-48-5-人月神话-软玉生香",
+          "title": "5.《人月神话》软玉生香",
+          "level": 2,
+          "bookPage": 360
+        },
+        {
+          "id": "sec-49-刘天北-文",
+          "title": "刘天北 文",
+          "level": 2,
+          "bookPage": 360
+        },
+        {
+          "id": "sec-50-从尺寸说起",
+          "title": "从尺寸说起",
+          "level": 2,
+          "bookPage": 360
+        },
+        {
+          "id": "sec-51-美味的分析",
+          "title": "美味的分析",
+          "level": 2,
+          "bookPage": 361
+        },
+        {
+          "id": "sec-52-来自法式餐馆-手术台和狼人的启示",
+          "title": "来自法式餐馆、手术台和狼人的启示",
+          "level": 2,
+          "bookPage": 363
+        },
+        {
+          "id": "sec-53-人月",
+          "title": "人月",
+          "level": 2,
+          "bookPage": 364
+        },
+        {
+          "id": "sec-54-概念完整性",
+          "title": "概念完整性",
+          "level": 2,
+          "bookPage": 365
+        },
+        {
+          "id": "sec-55-银弹和其他",
+          "title": "银弹和其他",
+          "level": 2,
+          "bookPage": 366
+        },
+        {
+          "id": "sec-56-尾声",
+          "title": "尾声",
+          "level": 2,
+          "bookPage": 368
+        },
+        {
+          "id": "sec-57-参考资料",
+          "title": "[参考资料]",
+          "level": 2,
+          "bookPage": 368
+        }
+      ],
+      "prevChapter": {
+        "id": "references",
+        "title": "注解与参考文献",
+        "fileName": "references.html"
+      },
+      "nextChapter": null
+    }
+  ]
+}

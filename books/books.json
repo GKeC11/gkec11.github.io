@@ -1,0 +1,21 @@
+[
+  {
+    "slug": "mythical-man-month",
+    "title": "人月神话",
+    "subtitle": "软件工程管理经典名著（The Mythical Man-Month: Essays on Software Engineering, Anniversary Edition），完整收录原书 19 章、结束语及人月落地实战体验附录。",
+    "authors": [
+      "[美] Frederick P. Brooks, Jr."
+    ],
+    "translators": [
+      "UMLChina翻译组",
+      "汪颖"
+    ],
+    "edition": "40周年中文纪念版",
+    "coverPath": "/books/mythical-man-month/cover.webp",
+    "chapterCount": 23,
+    "sourcePageCount": 390,
+    "entryPath": "/books/mythical-man-month/",
+    "fullMarkdownPath": "/books/mythical-man-month/full.md",
+    "llmsIndexPath": "/books/mythical-man-month/llms.txt"
+  }
+]

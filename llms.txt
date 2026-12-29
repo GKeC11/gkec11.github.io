@@ -1,0 +1,14 @@
+# GKeC11 Personal Site
+
+> 个人静态门户，包含 Life 生活台账分区与静态结构化电子书库（附带专供 AI 精读的纯净 Markdown 全文）。
+
+## Life
+
+- [Life 生活分区首页](/life/): 城市生活探索与筛选台账入口
+- [张江日月光周边生活与租房筛选台账](/life/zhangjiang/): 浦东祖冲之路 2399 号周边 20km SPA/足道与 10km 租房交互筛选数据
+
+## Books
+
+<!-- BOOKS_INDEX_START -->
+- [人月神话（40周年中文纪念版）](/books/mythical-man-month/llms.txt): 章节阅读入口 `/books/mythical-man-month/` | [AI 纯净全文 Markdown](/books/mythical-man-month/full.md)
+<!-- BOOKS_INDEX_END -->
