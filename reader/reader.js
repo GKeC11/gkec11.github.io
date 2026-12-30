@@ -83,7 +83,7 @@ function bindChapterKeyboardNav() {
     if (tag === "input" || tag === "textarea" || tag === "select" || (event.target && event.target.isContentEditable)) {
       return;
     }
-    const modalOpen = document.querySelector(".search-modal.open, .figure-lightbox.open");
+    const modalOpen = document.querySelector(".search-modal.open, .figure-lightbox.open, .repo-sync-modal.open");
     if (modalOpen) return;
 
     if (event.key === "ArrowLeft") {
@@ -213,6 +213,7 @@ function mountToolbarAndOverlays(article) {
     </div>
     <div class="reader-toolbar-right">
       <button type="button" class="reader-btn" id="reader-search-btn">🔍 搜索</button>
+      <button type="button" class="reader-btn" id="reader-annotations-btn">📝 批注</button>
       <button type="button" class="reader-btn" id="reader-prefs-btn">Aa 排版</button>
     </div>
   `;
@@ -364,6 +365,15 @@ function initReader() {
   bindChapterKeyboardNav();
   initFigureLightbox();
   initBookSearch();
+  import("/reader/annotations.js")
+    .then((mod) => {
+      if (mod && typeof mod.initAnnotations === "function") {
+        return mod.initAnnotations(article);
+      }
+    })
+    .catch((err) => {
+      console.error("Failed to initialize reader annotations:", err);
+    });
 }
 
 if (document.readyState === "loading") {

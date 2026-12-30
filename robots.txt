@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 Allow: /life/
 Disallow: /books
+Disallow: /annotations

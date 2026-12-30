@@ -29,7 +29,7 @@ jobs:
         run: |
           mkdir -p _site
           cp .nojekyll robots.txt index.html llms.txt _site/
-          cp -r assets life reader books _site/
+          cp -r assets life reader books annotations _site/
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
